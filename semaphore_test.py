@@ -61,7 +61,7 @@ p.stock = 100
 p.save()
 print(f"Stock reset to 100")
 
-NUM_THREADS = 100
+NUM_THREADS = 50
 results = [None] * NUM_THREADS
 threads = [
     threading.Thread(target=send_request, args=(TOKEN, results, i))
